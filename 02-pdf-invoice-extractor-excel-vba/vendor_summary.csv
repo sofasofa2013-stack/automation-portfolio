@@ -1,0 +1,4 @@
+vendor,currency,invoice_count,total_amount,overdue_amount
+Northwind Supply Co.,EUR,2,696.15,0.00
+Alpen Logistics GmbH,EUR,2,1076.95,1076.95
+Helios Studio Ltd.,USD,1,450.00,0.00

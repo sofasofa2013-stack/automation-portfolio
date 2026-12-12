@@ -1,0 +1,11 @@
+invoice_number,vendor,description,qty,unit_price,line_total,currency
+INV-2026-101,Northwind Supply Co.,Thermal Shipping Labels (20 rolls),2,45.00,90.00,EUR
+INV-2026-101,Northwind Supply Co.,Warehouse Barcode Scanner,1,189.00,189.00,EUR
+INV-2026-102,Alpen Logistics GmbH,Cross-Border Pallet Freight (DE-AT),3,140.00,420.00,EUR
+INV-2026-102,Alpen Logistics GmbH,Fuel Surcharge,1,35.00,35.00,EUR
+INV-2026-103,Helios Studio Ltd.,Product Photography Batch (15 SKUs),15,24.00,360.00,USD
+INV-2026-103,Helios Studio Ltd.,Color Retouching & Web Export,1,90.00,90.00,USD
+INV-2026-104,Northwind Supply Co.,Corrugated Packing Boxes (250 pcs),4,62.50,250.00,EUR
+INV-2026-104,Northwind Supply Co.,Kraft Packing Tape (36 rolls),2,28.00,56.00,EUR
+INV-2026-105,Alpen Logistics GmbH,Express Courier Delivery (Munich-Zurich),2,195.00,390.00,EUR
+INV-2026-105,Alpen Logistics GmbH,Customs Documentation Handling,1,60.00,60.00,EUR

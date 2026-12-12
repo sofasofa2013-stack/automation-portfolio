@@ -1,0 +1,6 @@
+source_file,invoice_number,vendor,issue_date,due_date,line_items_count,subtotal,tax,total_due,currency,status,math_check
+INV-2026-101.pdf,INV-2026-101,Northwind Supply Co.,2026-01-12,2026-02-11,2,279.00,53.01,332.01,EUR,Paid,PASS
+INV-2026-102.pdf,INV-2026-102,Alpen Logistics GmbH,2026-01-18,2026-02-02,2,455.00,86.45,541.45,EUR,Overdue,PASS
+INV-2026-103.pdf,INV-2026-103,Helios Studio Ltd.,2026-02-01,2026-03-03,2,450.00,0.00,450.00,USD,Pending,PASS
+INV-2026-104.pdf,INV-2026-104,Northwind Supply Co.,2026-02-08,2026-03-10,2,306.00,58.14,364.14,EUR,Paid,PASS
+INV-2026-105.pdf,INV-2026-105,Alpen Logistics GmbH,2026-02-14,2026-02-28,2,450.00,85.50,535.50,EUR,Overdue,PASS
