@@ -1,0 +1,15 @@
+order_id,order_date,customer_name,email,phone,country_code,amount,currency,status
+ORD-1001,2026-02-14,Anna Müller,anna.muller@example.com,+49305550192,DE,1250.50,USD,paid
+ORD-1002,2026-02-15,Lukas Weber,lukas.weber@example.de,+491705550144,DE,890.00,EUR,paid
+ORD-1003,2026-02-16,Claire Moreau,claire.moreau@example.fr,+33155501822,FR,420.00,USD,pending
+ORD-1005,2026-02-18,Sofia Lindqvist,sofia.lindqvist@example.se,+4685550133,SE,740.00,EUR,shipped
+ORD-1006,2026-02-19,Jan Novak,jan.novak@example.cz,+420222555019,CZ,315.00,USD,paid
+ORD-1008,2026-02-21,Tomasz Kowalski,tomasz.k@example.pl,+48225550144,PL,245.50,EUR,refunded
+ORD-1009,2026-02-22,David Chen,david.chen@example.com,+14155550199,US,2400.00,USD,paid
+ORD-1011,2026-02-24,Pierre Dubois,pierre.dubois@example.fr,+33655501190,FR,1480.25,EUR,shipped
+ORD-1013,2026-02-26,Klara Horvat,klara.horvat@example.hr,+38515550166,HR,510.00,EUR,paid
+ORD-1014,2026-02-27,Niels De Vries,niels.devries@example.nl,+31205550177,NL,980.40,USD,shipped
+ORD-1015,2026-02-28,Marta Silva,marta.silva@example.pt,+351215550120,PT,325.90,EUR,pending
+ORD-1017,2026-03-01,Eva Bauer,eva.bauer@example.at,+4315550145,AT,1020.00,EUR,paid
+ORD-1018,2026-03-02,Henrik Holm,henrik.holm@example.fi,+35895550111,FI,450.00,EUR,shipped
+ORD-1019,2026-03-03,Julia Santos,julia.santos@example.es,+34915550190,ES,675.25,EUR,paid

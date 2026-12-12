@@ -1,0 +1,6 @@
+source_row,order_id,order_date,customer_name,email,phone,country,amount,status,rejection_reason
+6,ORD-1004,2026-02-17,Marco Rossi,marco.rossi@@example.it,+39 02 5550 1923,IT,"€1.150,75",paid,invalid_email
+9,ORD-1007,20-02-2026,Elena Vance,n/a,+31 20 555 0181,Netherlands,$600.00,paid,invalid_email
+13,ORD-1010,2026-02-23,Hanna Berg,hanna.berg@example.no,+47 21 55 50 12,Norway,TBD,pending,invalid_or_negative_amount
+15,ORD-1012,2026-02-25,Sara Lind,sara.lind@example.dk,+45 32 55 50 14,Denmark,-150.00 USD,paid,invalid_or_negative_amount
+19,ORD-1016,not-a-date,Liam O'Connor,liam.oconnor@example.ie,+353 1 555 0188,Ireland,$199.99,paid,invalid_date
